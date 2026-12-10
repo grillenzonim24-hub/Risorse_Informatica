@@ -1,0 +1,1 @@
+# Risorse_Informatica
